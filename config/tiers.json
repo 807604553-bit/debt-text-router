@@ -1,0 +1,24 @@
+{
+  "tiers": {
+    "hard": {
+      "description": "需要强推理的任务",
+      "models": [],
+      "note": "待从真实配置导入"
+    },
+    "soft": {
+      "description": "常规任务",
+      "models": [],
+      "note": "待从真实配置导入"
+    },
+    "rescue": {
+      "description": "主模型失败后的兜底",
+      "models": [],
+      "warn": "rescue 到无 reasoningEffort 的座位要补一行日志"
+    },
+    "skip:manual": {
+      "description": "不自动分流，人工处理",
+      "note": "今日 23 条，对 not-applied 23"
+    }
+  },
+  "status": "骨架，模型列表待从 D:\\DSH-Home\\storages\\dsh-effort-router\\ 导入"
+}
